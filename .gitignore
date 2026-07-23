@@ -1,0 +1,31 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencias y compilación futura
+node_modules/
+dist/
+build/
+coverage/
+
+# Variables y secretos
+.env
+.env.*
+!.env.example
+
+# Logs y temporales
+*.log
+*.tmp
+*.bak
+*.zip
+
+# Copias locales del CRM
+backups/
+exports/

@@ -1,0 +1,13 @@
+MESÓN CRM v1.9 — INFORMES Y ANALÍTICA
+
+Novedades:
+- Informes calculados desde pedidos pagados y servidos.
+- Filtros por rango de fechas y sucursal.
+- KPIs de ventas, ticket medio, propinas y unidades vendidas.
+- Ventas por día, sucursal y método de pago.
+- Ranking de productos.
+- Detalle de tickets.
+- Exportación CSV compatible con Excel.
+- Vista de impresión optimizada.
+
+Abre index.html en un navegador moderno.

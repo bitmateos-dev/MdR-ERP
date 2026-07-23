@@ -1,0 +1,10 @@
+MESÓN CRM 2.0 — SPRINT 2
+
+Cambios principales:
+- Registro central de módulos.
+- Dashboard, Clientes, Reservas y Mesas desacoplados del router.
+- Ciclo de vida beforeRender/render/afterRender.
+- Compatibilidad completa con los datos y funciones de Sprint 1.
+- Versión interna 2.0.0-sprint.2.
+
+Consulta docs/MODULOS_SPRINT2.md para detalles técnicos.

@@ -1,0 +1,7 @@
+MESÓN CRM 2.0 — SPRINT 5
+
+Esta entrega incorpora modelos, validaciones, repositorios y una capa API intercambiable.
+La aplicación continúa funcionando con localStorage, pero los nuevos módulos ya disponen de una interfaz preparada para backend.
+
+Versión interna: 2.0.0-sprint.5
+Documentación: docs/SPRINT5.md

@@ -1,0 +1,15 @@
+MESÓN CRM v1.7 — Cocina KDS
+
+Novedades:
+- Pantalla de cocina independiente con comandas en tarjetas.
+- Flujo: Pendiente > En preparación > Lista > Servida.
+- Temporizador visible y alertas por demora.
+- Prioridad manual de comandas.
+- Filtros, búsqueda y ordenación.
+- Resumen operativo por estados y tiempo medio.
+- Envío de comandas desde el TPV sin cobrar.
+- Persistencia automática de cambios.
+- Diseño adaptable a tablet y móvil.
+
+Acceso demo:
+admin / admin123

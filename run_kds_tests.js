@@ -1,0 +1,15 @@
+global.window = global;
+global.structuredClone = global.structuredClone || (v => JSON.parse(JSON.stringify(v)));
+global.CRM_DATA = { pedidos: [], tpvCuentas: [], caja: { sesiones: [], movimientos: [] } };
+global.StorageManager = { save: () => true };
+global.CRMEventBus = { emit: () => {} };
+global.ProductosService = { getAll: () => [] };
+global.ProductosRepository = { replaceAll: () => {} };
+global.MovimientoInventarioService = { getAll: () => [] };
+global.MovimientoInventarioRepository = { replaceAll: () => {} };
+require('./src/modules/tpv/tpv.repository.js');
+require('./src/modules/kds/kds.service.js');
+require('./src/modules/tpv/tpv.service.js');
+require('./tests/kds.integration.test.js');
+const result = global.runKDSIntegrationTests();
+console.log(JSON.stringify(result, null, 2));

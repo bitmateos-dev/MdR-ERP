@@ -1,0 +1,12 @@
+MESÓN CRM 2.0 — SPRINT 6 REAL
+
+Cambios implementados:
+- AuthManager con inicio, cierre y restauración de sesión mediante sessionStorage.
+- Integración real del login existente con AuthManager.
+- SettingsService persistente con restaurante, moneda, IVA, zona horaria, tema y horarios.
+- NotificationCenter persistente con eventos, contador de no leídas y límite de 100 avisos.
+- Versión interna 2.0.0-sprint.6.
+- Compatibilidad conservada con los datos y módulos del Sprint 5.
+
+Nota de seguridad:
+Las cuentas siguen siendo de demostración y las contraseñas permanecen en frontend. La arquitectura queda preparada para sustituir este adaptador por autenticación de servidor/JWT.

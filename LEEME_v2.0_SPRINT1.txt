@@ -1,0 +1,19 @@
+MESÓN CRM 2.0 — SPRINT 1 CORE
+
+Cambios reales incluidos:
+- Router central de vistas.
+- Bus de eventos desacoplado.
+- Servicio central de permisos.
+- Componentes reutilizables para modal y notificaciones.
+- Servicio común de acceso a datos.
+- Bootstrap y control de versión del núcleo.
+- Integración de app.js con el nuevo router y permisos.
+- Documentación de arquitectura.
+
+Compatibilidad:
+- Conserva las funciones de la v1.9.
+- Mantiene localStorage y los datos anteriores.
+- La migración es progresiva para reducir regresiones.
+
+Siguiente sprint:
+- Migración de Dashboard, Clientes, Reservas y Mesas a src/modules.

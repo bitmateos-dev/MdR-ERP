@@ -1,0 +1,11 @@
+MESÓN CRM v1.4
+
+Novedades:
+- Vista de clientes rediseñada con tarjetas y segmentación.
+- Resumen de clientes, VIP, actividad y ticket medio.
+- Sistema de fidelización por puntos y niveles Bronce, Plata y Oro.
+- Ficha 360 con historial de reservas, gasto, frecuencia, preferencias y alergias.
+- Nuevos filtros y ordenación.
+- Diseño responsive para tablet y móvil.
+
+Acceso demo: admin / admin123

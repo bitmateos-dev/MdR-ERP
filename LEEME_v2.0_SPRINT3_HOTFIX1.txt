@@ -1,0 +1,9 @@
+MESÓN CRM 2.0 — SPRINT 3 HOTFIX 1
+
+Corrección realizada:
+- Reparada la pestaña Clientes.
+- El código llamaba por error a Utils.todayISO() y Utils.currency().
+- Las utilidades reales del proyecto están disponibles como CRMUtils.today() y CRMUtils.currency().
+- Sustituidas todas las referencias incompatibles en la vista y ficha de clientes.
+
+La corrección mantiene compatibilidad con los datos guardados y el resto de módulos.

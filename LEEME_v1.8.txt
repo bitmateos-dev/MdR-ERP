@@ -1,0 +1,16 @@
+MESÓN CRM v1.8 — CAJA
+
+Novedades:
+- Apertura de caja por sucursal con fondo inicial.
+- Registro de entradas y salidas de efectivo.
+- Cobros del TPV vinculados automáticamente a la caja abierta.
+- Resumen por método de pago.
+- Efectivo teórico calculado automáticamente.
+- Cierre y arqueo con efectivo real, diferencia y observaciones.
+- Historial de cierres y persistencia local.
+
+Uso recomendado:
+1. Accede como administrador o gerente.
+2. Abre Caja y selecciona la sucursal.
+3. Abre una sesión antes de realizar cobros en el TPV.
+4. Al terminar el turno, cuenta el efectivo y cierra la caja.

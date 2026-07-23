@@ -1,0 +1,7 @@
+MESÓN CRM 2.0 — SPRINT 3
+
+- TPV, Cocina, Caja e Inventario integrados en el registro modular.
+- Router desacoplado de las implementaciones operativas.
+- Ciclo de vida de módulos ampliado con entrada y salida.
+- Compatibilidad completa con datos y funciones anteriores.
+- Documentación técnica en docs/MODULOS_SPRINT3.md.

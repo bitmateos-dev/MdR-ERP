@@ -1,0 +1,13 @@
+MESÓN CRM 2.0 — SPRINT 4
+
+Esta entrega completa la primera fase de modularización del núcleo.
+
+Novedades:
+- Reportes y Configuración migrados al registro modular.
+- Configuración protegida para administradores.
+- Auditoría local de navegación y módulos.
+- Documentación técnica actualizada.
+- Compatibilidad con versiones anteriores.
+
+Abrir index.html en un navegador moderno.
+Credenciales de demostración: admin / admin123

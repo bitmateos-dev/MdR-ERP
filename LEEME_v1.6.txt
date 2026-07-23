@@ -1,0 +1,15 @@
+MESÓN CRM v1.6 — TPV
+
+Novedades:
+- TPV modular en tpv.js.
+- Carrito con cantidades, búsqueda y categorías.
+- Selección de mesa o servicio de mostrador.
+- Cobro en efectivo, tarjeta o mixto.
+- Descuentos, propinas e IVA.
+- Creación automática de pedidos pagados.
+- Ticket imprimible.
+- Descuento básico de inventario para productos vinculados.
+- Persistencia automática con StorageManager.
+
+Acceso de prueba: admin / admin123
+Abra index.html en un navegador moderno.
